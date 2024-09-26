@@ -2,7 +2,7 @@
 
 This is a detailed step-by-step guide on setting up a minimal containerized php development environment with local HTTPS to develop a Laravel + Livewire + Tailwind application from the ground up including building the initial image out of a Dockerfile.
 
-To get up and running as quickly as possible without all the extra steps, optionally follow the [Quick Start](https://git.gomarcd.dev/linktank/linktank/wiki/Quick-Start) guide instead that uses the already built image.
+To get up and running as quickly as possible without all the extra steps, optionally follow the [Quick Start](https://github.com/gomarcd/linktank/wiki/Quick-Start) guide instead that uses the already built image.
 
 ## Docker
 
