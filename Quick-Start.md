@@ -1,18 +1,18 @@
 # Quick Start
 
-Follow these steps to quickly clone down the repo and start working on LinkTank. More detailed guide [here](https://git.gomarcd.dev/gomarcd/linktank/wiki/Detailed-Guide%3A-Setting-Up-Development-Environment).
+Follow these steps to quickly clone down the repo and start working on LinkTank. More detailed guide [here](https://github.com/gomarcd/linktank/wiki/Detailed-Guide:-Setting-Up-Development-Environment).
 
 ## Clone
 Clone down the git repo:
 ```
-git clone git.gomarcd.dev/linktank/linktank
+git clone https://github.com/gomarcd/linktank
 ```
 Adjust `.git/config` as needed.
 ## Config
 ```
 cd linktank && cp docker-compose.yml.example docker-compose.yml && cp app/.env.example app/.env
 ```
-Remember to [import Caddy cert](https://git.gomarcd.dev/linktank/linktank/wiki/Detailed-Guide%3A-Setting-Up-Development-Environment#local-https).
+Remember to [import Caddy cert](https://github.com/gomarcd/linktank/wiki/Detailed-Guide:-Setting-Up-Development-Environment#local-https).
 ## Launch
 ```
 docker compose up -d
